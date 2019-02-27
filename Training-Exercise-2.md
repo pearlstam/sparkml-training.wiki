@@ -11,12 +11,43 @@
 
 <br/>
 
-1. Index the species column 
+1. Find an indexer function 
 
-    The decision tree algorithm as defined in the spark ml package requires the labels to be predicted to be of double type, so we need to find a function that indexes our string column species into doubles.
+    The decision tree algorithm as defined in the spark ml classification package requires the labels to be predicted to be of double type, so we need to find a function that indexes our string column species into doubles.
+ 
+Find a function in the [spark ml feature documentation](https://spark.apache.org/docs/latest/ml-features.html) 
 
-    a. Find a function in the [spark ml feature documentation](https://spark.apache.org/docs/latest/ml-features.html) and create a new spark dataframe indexed_iris_df with a label column with the indexed values of the species.
+2. Create an indexer
+   
+   Hopefully you found the StringIndexer function in the previous stage. First step is to import the [StringIndexer](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.StringIndexer) from the pyspark ml feature package and to create an indexer with inputCol='species' and outputCol='label'    
 
-   b. Use the StringIndexer function from the spark ml feature package to create a new dataframe called indexed_iris_df with a new column 'label' that is the index of the species column
+<br/>
 
-   c. Verify the results by grouping the new dataframe by label and species to see what label is assigned to what species
+3. Fit the data on the indexer
+
+   The next step is to create an indexer_model by fitting the iris_df on the indexer just created.
+
+model = indexer.fit(df) 
+
+<br/>
+
+4. Apply the model to the df
+
+   Now that we have created a model we can apply it to the dataset by calling the transform method. Let's create a new dataframe called indexed_iris_df where we transform the iris df.
+
+new_df = model.transform(df)
+
+<br/>
+
+5. Verify the results
+
+   Take a look at the indexed_iris_df just created. You should see a new column called 'label' with the index of the species column. 
+
+Group the indexed_iris_df by label and species to check if the indexer has done his work properly.
+
+ <br/>
+
+6. 
+
+
+3. Create a feature vector
