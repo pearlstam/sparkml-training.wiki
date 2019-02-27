@@ -19,7 +19,7 @@ Find a function in the [spark ml feature documentation](https://spark.apache.org
 
 2. Create an indexer
    
-   Hopefully you found the StringIndexer function in the previous stage. First step is to import the [StringIndexer](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.StringIndexer) from the pyspark ml feature package and to create an indexer with inputCol='species' and outputCol='label'    
+   Hopefully you found the StringIndexer function in the previous step. First step is to import the [StringIndexer](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.StringIndexer) from the pyspark ml feature package and to create an indexer with inputCol='species' and outputCol='label'    
 
 <br/>
 
