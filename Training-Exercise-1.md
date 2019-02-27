@@ -1,4 +1,4 @@
-# K- nearest neigbour regression
+# Explore data
 In this exercise we are going to predict the species of the iris by using the K-nearest neighbour algorithm
 
 1. Import the dataset
@@ -28,13 +28,7 @@ See if you can create a boxplot with the species as the key and the different an
 
    Count the number of rows per species by grouping the data by species and counting the number of rows
 
-
-6. Prepare the data
-
-   Now that we have explored the data we know that: 
-We have a classification problem
-
-
+<br/>
 
 
 
