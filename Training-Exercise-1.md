@@ -1,14 +1,39 @@
-# Title
-Description
+# K- nearest neigbour regression
+In this exercise we are going to predict the species of the iris by using the K-nearest neighbour algorithm
 
-1. Task 1
+1. Import the dataset
 
-   description task 1
+   Import the seaborn package as sns and load the iris dataset into the iris variable
 
 <br/>
 
-2. Task 2
+2. Display the dataset
 
-   description task 2
+   Use the display function to explore the dataset. There are four features, containing the dimensions of parts of the iris flower structures. The label column is the Species of the flower. The goal is to create and test a k-nearest neighbour algorithm to correctly classify the species. 
+See if you can create a boxplot with the species as the key and the different and the petal_width as the value. What do you notice? Also try the other widths and lengths. 
+
+<br/>
+
+3. Covert the data to a spark dataframe
+
+   Since we want to use the spark machine learning libraries we need to transform our dataset to a spark dataframe. Use the spark.createDataFrame() function to create a spark dataframe from the iris dataset.
+
+<br/>
+
+4. Find out the datatypes of the columns of de spark dataframe just created.
+
+<br/>
+
+5. Count the number of rows per species
+
+   Count the number of rows per species by grouping the data by species and counting the number of rows
+
+
+
+
+
+
+
+
 
 <br/>[Solutions to Exercise 1]()<br/><br/>
