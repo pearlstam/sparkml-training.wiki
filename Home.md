@@ -1,12 +1,18 @@
 Welcome to this Spark ML training.
 
-## Prerequisites
+<br/>
+
+### Prerequisites
 This training assumes that you already followed the [Spark SQL](https://github.com/jorisdevrede/pyspark-training/wiki) and the [Seaborn Visualization](https://github.com/jorisdevrede/seaborn-training/wiki) training.
 
-## Preparation
+<br/>
+
+### Preparation
 [Here](https://github.com/pearlstam/sparkml-training/wiki/Preparation) the steps to get you set up for the training.
 
-## Start the Training
+<br/>
+
+### Start the Training
 You can start the training from [this page](https://github.com/pearlstam/sparkml-training/wiki/Training).
 
 Have fun!
