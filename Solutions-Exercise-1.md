@@ -33,9 +33,3 @@ iris_df.groupby("species").count().show()
 ```
 
 <br/>
-
-
-
-
-
-<br/>[Solutions to Exercise 1]()<br/><br/>
