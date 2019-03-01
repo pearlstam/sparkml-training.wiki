@@ -1,5 +1,5 @@
 [Home](https://github.com/pearlstam/sparkml-training/wiki/)<br/>
-&nbsp;&nbsp; [Preparation]()
+&nbsp;&nbsp; [Preparation](https://github.com/pearlstam/sparkml-training/wiki/Preparation)
 
 [Training](https://github.com/pearlstam/sparkml-training/wiki/Training)<br/>
 &nbsp;&nbsp; [Exercise 1](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-1)<br/>
