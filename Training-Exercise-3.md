@@ -16,14 +16,15 @@ No that we have prepared the data we are almost ready to start modeling.
 
 <br/>
 
-3.  Fit a model
+3. Fit a model
 
    Create a decisiontree_model by fitting the classifier to the train data
 
 <br/>
+
 4. View the model
 
-   Since the model is fairly simple (there is a small number of features and a small number of outcomes) we can visualise the model to get a better understanding of it. use the toDebugString function on the model to see what it looks like.
+   Since the model is fairly simple (there is a small number of features and a small number of outcomes) we can visualise the model to get a better understanding of it. use the toDebugString function on the model to see what it looks like. Try to draw the decisiontree.
 
 <br/>
 5. Transform the test data
