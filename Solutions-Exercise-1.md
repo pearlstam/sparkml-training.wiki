@@ -29,7 +29,7 @@
 
 5. Count the number of rows per species
 ```
-iris_df.groupby("species").count().show()
+>>> iris_df.groupby("species").count().show()
 ```
 
 <br/>
