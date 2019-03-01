@@ -44,9 +44,8 @@ No that we have prepared the data we are almost ready to start modeling.
  
    Now let's take a look at the predictions. Note that the result of the model.transform(df) is again a dataframe so you can use dataframe functions on the predictions
 
-<br/>
 
- 
+<br/>[Solutions to Exercise 3](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-3)<br/><br/>
 
 
    
