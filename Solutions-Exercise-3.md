@@ -6,8 +6,8 @@
 
 2. Check if the labels are evenly distributed over the trainset and the testset
 ```
-train_df.groupby('species').count().show()
-test_df.groupby('species').count().show()
+>>> train_df.groupby('species').count().show()
+>>> test_df.groupby('species').count().show()
 ```
 
 3. Create a classifier
