@@ -1,9 +1,11 @@
 # Explore data
-In this exercise we are going to predict the species of the iris by using the K-nearest neighbour algorithm
+In this exercise we are going to predict the species of the iris by using the K-nearest neighbour algorithm.
+
+<br/>
 
 1. Import the dataset
 
-   Import the seaborn package as sns and load the iris dataset into the iris variable
+   Import the seaborn package as sns and load the iris dataset into the `iris` variable. See [exercise 1](https://github.com/jorisdevrede/seaborn-training/wiki/Training-Exercise-1) of the visualization training for help.
 
 <br/>
 
@@ -26,12 +28,6 @@ See if you can create a boxplot with the species as the key and the different an
 
 5. Count the number of rows per species
 
-   Count the number of rows per species by grouping the data by species and counting the number of rows
-
-<br/>
-
-
-
-
+   Count the number of rows per species by grouping the data by species and counting the number of rows.
 
 <br/>[Solutions to Exercise 1](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-1)<br/><br/>
