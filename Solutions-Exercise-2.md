@@ -8,7 +8,7 @@
 ```
 >>> from pyspark.ml.feature import StringIndexer
 >>> indexer = StringIndexer(inputCol="species", outputCol="label")
-
+```
 <br/>
 
 3. Fit the data on the indexer
