@@ -11,8 +11,15 @@ Now that we have created a model and applied the model to the testset we can tak
 
 2. Create a confusion matrix
 
-   To get an idea of how wel the model performs, we can create a [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix). Try to create a confusion matrix using the [pivot](https://spark.apache.org/docs/latest/api/python/_modules/pyspark/sql/group.html#GroupedData.pivot) function.
+   To get an idea of how well the model performs, we can create a [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix). Try to create a confusion matrix using the [pivot](https://spark.apache.org/docs/latest/api/python/_modules/pyspark/sql/group.html#GroupedData.pivot) function.
 
+<br/>
+
+3. Use the spark ml evaluator to evaluate the model
+
+   With the confusion matrix we can easily count the number of correcly and incorrectly predicted labels. Spark ml also provides us with some functions to measure the performance of our model. Since we have a multi class classification model, we have to use the (MulticlassClassificationEvaluator)[https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.evaluation.MulticlassClassificationEvaluator] to evaluate the model. 
+
+   What is the accuracy of our model?
   
 
 
