@@ -38,7 +38,7 @@ No that we have prepared the data we are almost ready to start modeling.
 <br/>
 7. Check the performance
 
-   Now that we have created predictions we want to know how well our model performs. Let's start by creating a confusion matrix 
+   Now that we have created predictions we want to know how well our model performs. Let's start by creating a confusion matrix (or something)
 
  
 
