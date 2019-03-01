@@ -22,7 +22,9 @@ See if you can create a boxplot with the species as the key and the different an
 
 <br/>
 
-4. Find out the datatypes of the columns of de spark dataframe just created.
+4. Check datatypes
+
+   Find out the datatypes of the columns of de spark dataframe just created.
 
 <br/>
 
