@@ -1,5 +1,5 @@
 # Explore data
-In this exercise we are going to explore the dataset that we're going to use for machine learning.
+In this exercise we are going to explore the dataset that we're going to use for machine learning, which is an example dataset from the Seaborn package.
 
 <br/>
 
@@ -16,9 +16,9 @@ See if you can create a boxplot with the species as the key and the different an
 
 <br/>
 
-3. Covert the data to a spark dataframe
+3. Convert the data to a spark dataframe
 
-   Since we want to use the spark machine learning libraries we need to transform our dataset to a spark dataframe. Use the spark.createDataFrame() function to create a spark dataframe from the iris dataset.
+   Since we want to use the spark machine learning libraries we need to transform our dataset to a spark dataframe. Use the `spark.createDataFrame()` function to create a spark dataframe from the iris dataset.
 
 <br/>
 
