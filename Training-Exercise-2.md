@@ -1,9 +1,9 @@
 # Prepare the data
 
    Now that we have explored the data we know that: 
-   1. We have a classification problem,
-   2. We have three species of iris e.g. categories, each with 50 cases,
-   4. We have 4 numerical features
+   - We have a classification problem,
+   - We have three species of iris e.g. categories, each with 50 cases,
+   - We have 4 numerical features
 
 <br/>
 
@@ -13,13 +13,15 @@
 
 1. Find an indexer function 
 
-    The decision tree algorithm as defined in the spark ml classification package requires the labels to be predicted to be of double type, so we need to find a function that indexes our string column species into doubles.
+   The decision tree algorithm as defined in the spark ml classification package requires the labels to be predicted to be of double type, so we need to find a function that indexes our string column species into doubles.
  
 Find a function in the [spark ml feature documentation](https://spark.apache.org/docs/latest/ml-features.html) 
 
+<br/>
+
 2. Create an indexer
    
-   Hopefully you found the StringIndexer function in the previous step. First step is to import the [StringIndexer](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.StringIndexer) from the pyspark ml feature package and to create an indexer with inputCol='species' and outputCol='label'    
+   Hopefully you found the StringIndexer function in the previous step. The first step to index the species column is to import the [StringIndexer](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.StringIndexer) from the pyspark ml feature package so that we can create an indexer with inputCol='species' and outputCol='label'    
 
 <br/>
 
