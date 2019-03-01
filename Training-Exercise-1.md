@@ -1,5 +1,5 @@
 # Explore data
-In this exercise we are going to predict the species of the iris by using the K-nearest neighbour algorithm.
+In this exercise we are going to explore the dataset that we're going to use for machine learning.
 
 <br/>
 
