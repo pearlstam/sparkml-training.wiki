@@ -27,11 +27,13 @@ No that we have prepared the data we are almost ready to start modeling.
    Since the model is fairly simple (there is a small number of features and a small number of outcomes) we can visualise the model to get a better understanding of it. use the toDebugString function on the model to see what it looks like. Try to draw the decisiontree.
 
 <br/>
+
 5. Transform the test data
 
    Now that we have created a model and understand how it works we can create predictions by appling the model to to our testset by using the transform function. 
 
 <br/>
+
 6. Look at the predictions
  
    Now let's take a look at the predictions. Note that the result of the model.transform(df) is again a dataframe so you can use dataframe functions on the predictions
