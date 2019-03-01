@@ -53,3 +53,5 @@ Group the indexed_iris_df by label and species to check if the indexer has done 
 
    Sparks decisiontree algorithm also requires us to put all of the features we want to use to predict the label in a vector. For this task we can use the [vectorAssembler](https://spark.apache.org/docs/latest/ml-features.html#vectorassembler). First create an assembler and use the transform function to apply the assembler to the indexed_iris_df. 
 
+<br/>[Solutions to Exercise 2](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-2)<br/><br/>
+
