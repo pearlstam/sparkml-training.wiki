@@ -34,4 +34,4 @@ See if you can create a boxplot with the species as the key and the different an
 
 
 
-<br/>[Solutions to Exercise 1](Solutions_Exercise_1)<br/><br/>
+<br/>[Solutions to Exercise 1](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-1)<br/><br/>
