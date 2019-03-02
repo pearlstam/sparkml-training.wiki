@@ -1,4 +1,4 @@
-Welcome to this Spark ML training.
+Welcome to the Spark ML training! This training will help you get you on your way with machine learning using Spark ML in Python.
 
 <br/>
 
