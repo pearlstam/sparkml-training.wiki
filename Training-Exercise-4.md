@@ -1,7 +1,7 @@
-# Check performance
+# Check the model performance
+We created our first machine learning model. Hooray! But how well did it do? In this exercise we are going to look at just that, the performance of the model.
 
-Now that we have created a model and applied the model to the testset we can take a look at the performance of the model.
-
+<br/>
 
 1. Select the label, prediction and probability column and try to explain what you see
 
@@ -17,14 +17,6 @@ Now that we have created a model and applied the model to the testset we can tak
 
 3. Use the spark ml evaluator to evaluate the model
 
-   With the confusion matrix we can easily count the number of correcly and incorrectly predicted labels. Spark ml also provides us with some functions to measure the performance of our model. Since we have a multi class classification model, we have to use the [MulticlassClassificationEvaluator](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.evaluation.MulticlassClassificationEvaluator) to evaluate the model. 
-
-   What is the accuracy of our model?
+   With the confusion matrix we can easily count the number of correctly and incorrectly predicted labels. Spark ml also provides us with some functions to measure the performance of our model. Since we have a multi class classification model, we have to use the [MulticlassClassificationEvaluator](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.evaluation.MulticlassClassificationEvaluator) to evaluate the model. What is the accuracy of the model?
 
 <br/>[Solutions to Exercise 3](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-3)<br/><br/>
-
-
-   
-   
-
-   
