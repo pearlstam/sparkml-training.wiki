@@ -1,5 +1,5 @@
-# Explore data
-In this exercise we are going to explore the dataset that we're going to use for machine learning, which is an example dataset from the Seaborn package.
+# Explore the data
+In this exercise we are going to explore the dataset that we're going to use for our machine learning algorithm. The dataset is from the Seaborn package, which has a handy function to load online sample sets.
 
 <br/>
 
