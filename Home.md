@@ -1,4 +1,4 @@
-Welcome to the Spark ML training! This training will help you get you on your way with machine learning using Spark ML in Python.
+Welcome to the Spark ML training! This training will help you get you on your way with machine learning using Spark ML in Python. 
 
 <br/>
 
@@ -8,7 +8,7 @@ This training assumes that you already followed the [Spark SQL](https://github.c
 <br/>
 
 ### Preparation
-[Here](https://github.com/pearlstam/sparkml-training/wiki/Preparation) the steps to get you set up for the training.
+[Here](https://github.com/pearlstam/sparkml-training/wiki/Preparation) are the steps to get you set up for the training. 
 
 <br/>
 
