@@ -19,4 +19,4 @@ We created our first machine learning model. Hooray! But how well did it do? In 
 
    With the confusion matrix we can easily count the number of correctly and incorrectly predicted labels. Spark ml also provides us with some functions to measure the performance of our model. Since we have a multi class classification model, we have to use the [MulticlassClassificationEvaluator](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.evaluation.MulticlassClassificationEvaluator) to evaluate the model. What is the accuracy of the model?
 
-<br/>[Solutions to Exercise 3](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-3)<br/><br/>
+<br/>[Solutions to Exercise 4](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-4)<br/><br/>
