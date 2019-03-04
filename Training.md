@@ -1,4 +1,4 @@
-This training will teach you how to do machine learning using the Spark ML packages in Python. The training is divided into exercises where each exercise builds on the results of the previous ones.
+This training will teach you how to do machine learning using the Spark ML packages in Python. The training is divided into exercises where each exercise builds on the results of the previous ones. The first four exercises will show you how to use a decision tree algorithm.
 
 <br/>
 
