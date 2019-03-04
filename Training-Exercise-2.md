@@ -1,6 +1,6 @@
 # Prepare the data
 In the previous exercise we explored the data. We now know that we have: 
-- one classification problem,
+- a classification problem,
 - three species of iris e.g. categories, each with 50 cases, and
 - four numerical features.
 
