@@ -31,7 +31,10 @@ In this exercise we are going to use the data that we prepared to make a decisio
 
 5. View the model
 
-   Since the model is fairly simple (there is a small number of features and a small number of outcomes) we can visualize the model to get a better understanding of it. use the toDebugString function on the model to see what it looks like. Try to draw the decision tree.
+   Since the model is fairly simple (there is a small number of features and a small number of outcomes) we can visualize the model to get a better understanding of it. Use the `toDebugString` function on the model to see what it looks like. Try to draw the decision tree.
+
+   Because we are in the Databricks environment we can also use the special `display` function to visualize the model, by giving it the model.stages[-1] as the parameter.
+
 
 <br/>
 
