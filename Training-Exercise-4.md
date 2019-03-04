@@ -5,7 +5,7 @@ We created our first machine learning model. Hooray! But how well did it do? In 
 
 1. Select the label, prediction and probability column and try to explain what you see
 
-   The label column tels us the actual label of the row. The prediction column gives three probabilities, for each label one, the model has determined. The prediction column shows us the label with the highest probability in the probabilities column. If the label and the prediction are the same, it means the model has predicted the label correctly, if not, the model was wrong.
+   The label column tels us the actual label of the row. The probability column gives three probabilities, for each label one, the model has determined. The prediction column shows us the label with the highest probability in the probabilities column. If the label and the prediction are the same, it means the model has predicted the label correctly, if not, the model was wrong.
 
 <br/>
 
