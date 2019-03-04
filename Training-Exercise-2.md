@@ -22,13 +22,15 @@ In this exercise we are going to prepare the data for a [decision tree algorithm
 
 3. Fit the data on the indexer
 
-   The next step is to create an `indexer_model` by fitting the `iris_df` dataframe on the indexer just created. This is done in the following way: `model = indexer.fit(df)`.
+   The next step is to create an `indexer_model` by fitting the `iris_df` dataframe on the indexer just created. 
+<!--This is done in the following way: `model = indexer.fit(df)`.-->
 
 <br/>
 
 4. Apply the model to the df
 
-   Now that we have created a model we can apply it to the dataset by calling the transform method. Let's create a new dataframe called indexed_iris_df where we transform the iris df. The syntax for fitting is `new_df = model.transform(df)`.
+   Now that we have created a model we can apply it to the dataset by calling the transform method. Let's create a new dataframe called indexed_iris_df where we transform the iris df. 
+<!--The syntax for fitting is `new_df = model.transform(df)`.-->
 
 <br/>
 
