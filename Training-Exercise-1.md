@@ -11,7 +11,7 @@ In this exercise we are going to explore the dataset that we're going to use for
 
 2. Display the dataset
 
-   Use the display function to explore the dataset. There are four features, containing the dimensions of parts of the iris flower structures. The label column is the Species of the flower. The goal is to create and test a k-nearest neighbour algorithm to correctly classify the species. 
+   Use the display function to explore the dataset. There are four features, containing the dimensions of parts of the iris flower structures. The label column is the Species of the flower. The goal is to create and test a decision tree algorithm to correctly classify the species. 
 See if you can create a boxplot with the species as the key and the different and the petal_width as the value. What do you notice? Also try the other widths and lengths. 
 
    **HINT** The Databricks Notebook environment has a special `display()` function, which takes as its parameter the object that you want to display.
