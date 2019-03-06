@@ -1,0 +1,16 @@
+# Check the model performance
+We discovered the optimal centers for 3 clusters using the K-means algorithm. The only question is whether 3 is the optimal number of clusters. Maybe the dataset is better off being grouped into more or less clusters. In this exercise we are going to find the optimal number of clusters using a [ClusteringEvaluator](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.evaluation.ClusteringEvaluator).
+
+<br/>
+
+1. Calculate the Silhouette score
+
+   Create a [ClusteringEvaluator](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.evaluation.ClusteringEvaluator) and determine the silhouette score for the `predictions` dataframe that you created in exercise 7.
+
+<br/>
+
+2. Determine the optimal number of clusters
+
+   Run your Kmeans model and its evaluation again to calculate the silhouette score for cluster sizes from 2 through 10. Find which cluster size has the optimal score.
+
+<br/>[Solutions to Exercise 8](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-8)<br/><br/>
