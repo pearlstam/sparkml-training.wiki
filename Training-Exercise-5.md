@@ -19,7 +19,7 @@ In the first four exercises we worked with the supervised decision tree model. N
 
 3. Display the data
 
-   Look at the data to get a feel for its content. We can do this using the `display` function on the `cars_df` dataframe, or by using the `show` function of the dataframe itself. We can also use the `dtypes` property or `printSchema` function to verify that the data was loaded using our custom schema.
+   Look at the data to get a feel for its content. We can do this using the `display` function on the `cars_df` dataframe, or by using the `show` function of the dataframe itself. We can also use the `dtypes` property or `printSchema` function of the dataframe. What do you notice about the columns and their datatypes?
 
 <br/>
 
