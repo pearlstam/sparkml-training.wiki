@@ -15,4 +15,10 @@ In the first four exercises we worked with the supervised decision tree model. N
 
    **HINT** The default location where the file is stored in Databricks is `/FileStore/tables/cars.csv`.
 
+<br/>
+
+3. Explore the data
+
+   Look at the data to get a feel for its content. We can do this using the `display` function on the `cars_df` dataframe, or by using the `show` function of the dataframe itself. We can also use the `dtypes` property or `printSchema` function to verify that the data was loaded using our custom schema.
+
 <br/>[Solutions to Exercise 5](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-5)<br/><br/>
