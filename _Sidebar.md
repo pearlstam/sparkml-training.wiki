@@ -6,3 +6,4 @@
 &nbsp;&nbsp; [Exercise 2](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-2)<br/>
 &nbsp;&nbsp; [Exercise 3](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-3)<br/>
 &nbsp;&nbsp; [Exercise 4](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-4)<br/>
+&nbsp;&nbsp; [Exercise 5](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-5)<br/>
