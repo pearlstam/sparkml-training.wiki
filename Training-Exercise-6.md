@@ -1,4 +1,6 @@
 # Prepare the data
+In this exercise we are going to prepare the data for the algorithm.
+
 
 <br/>
 
