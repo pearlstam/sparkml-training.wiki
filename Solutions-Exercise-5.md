@@ -1,8 +1,11 @@
-1. Upload the dataset
+2. Load the data
+   ```python
+   cars_df = spark.read.csv('/FileStore/tables/cars.csv')
+   ```
 
 <br/>
 
-2. Load the dataset
+4. Reload the data
    ```python
    from pyspark.sql.types import StructField, StructType, StringType, IntegerType, DoubleType
 
