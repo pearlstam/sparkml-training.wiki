@@ -11,7 +11,7 @@ In the first four exercises we worked with the supervised decision tree model. N
 
 2. Load the dataset
 
-   Load the data as a Spark SQL DataFrame named `cars_df`. 
+   Load the data as a Spark SQL DataFrame named `cars_df`. Note that the data in this dataset is a bit fickle, so we are going to help Spark with an explicit schema when loading the data.
 
    **HINT** The default location where the file is stored in Databricks is `/FileStore/tables/cars.csv`.
 
