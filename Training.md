@@ -7,3 +7,4 @@ This training will teach you how to do machine learning using the Spark ML packa
 ## &nbsp;&nbsp;[Exercise 2](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-2) 
 ## &nbsp;&nbsp;[Exercise 3](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-3) 
 ## &nbsp;&nbsp;[Exercise 4](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-4) 
+## &nbsp;&nbsp;[Exercise 5](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-5) 
