@@ -14,7 +14,7 @@
      StructField("cylinders", IntegerType(), True),
      StructField("cubicinches", IntegerType(), True),
      StructField("hp", IntegerType(), True),
-     StructField("weightlibs", IntegerType(), True),
+     StructField("weightlbs", IntegerType(), True),
      StructField("time-to-60", DoubleType(), True),
      StructField("year", IntegerType(), True),
      StructField("brand", StringType(), True)
