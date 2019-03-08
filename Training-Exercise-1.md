@@ -1,11 +1,11 @@
 # Explore the data
-In this exercise we are going to explore the dataset that we're going to use for our machine learning algorithm. The dataset is from the Seaborn package, which has a handy function to load online sample sets.
+In this exercise we are going to explore the dataset that we're going to use for our decision tree machine learning algorithm. We will take a dataset from the Seaborn visualization package, which has a handy function to load online sample sets. The `iris` dataset is the one we are going to use.
 
 <br/>
 
 1. Import the dataset
 
-   Import the seaborn package as sns and load the iris dataset into the `iris` variable. See [exercise 1](https://github.com/jorisdevrede/seaborn-training/wiki/Training-Exercise-1) of the visualization training for help.
+   Import the seaborn package as `sns` and load the iris dataset into the `iris` variable. See [exercise 1](https://github.com/jorisdevrede/seaborn-training/wiki/Training-Exercise-1) of the visualization training for help.
 
 <br/>
 
