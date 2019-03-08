@@ -18,4 +18,6 @@
     inputCols=["mpg", "cylinders", "cubicinches", "hp", "weightlbs", "time-to-60", "year"],
     outputCol="features",
     handleInvalid="skip")
+
+   cars_vec_df = assembler.transform(cars_df)
    ```
