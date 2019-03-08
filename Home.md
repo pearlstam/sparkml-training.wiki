@@ -3,7 +3,8 @@ Welcome to the Spark ML training! This training will help you get you on your wa
 <br/>
 
 ### Prerequisites
-This training assumes that you already followed the [Spark SQL](https://github.com/jorisdevrede/pyspark-training/wiki) and the [Seaborn Visualization](https://github.com/jorisdevrede/seaborn-training/wiki) training. You should have a basic understanding of Python and PySpark.
+- This training assumes that you already followed the [Spark SQL](https://github.com/jorisdevrede/pyspark-training/wiki) and the [Seaborn Visualization](https://github.com/jorisdevrede/seaborn-training/wiki) training. You should have a basic understanding of Python and PySpark.
+- You should know the difference between [supervised and unsupervised learning](https://towardsdatascience.com/supervised-vs-unsupervised-learning-14f68e32ea8d). 
 
 <br/>
 
