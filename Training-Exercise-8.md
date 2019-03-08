@@ -1,5 +1,5 @@
 # Check the model performance
-We discovered the optimal centers for 3 clusters using the K-means algorithm. The only question is whether 3 is the optimal number of clusters. Maybe the dataset is better off being grouped into more or less clusters. In this exercise we are going to find the optimal number of clusters using a [ClusteringEvaluator](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.evaluation.ClusteringEvaluator).
+We discovered the optimal centers for 3 clusters using the K-means algorithm. The only question is whether 3 is the optimal number of clusters. Maybe the dataset is better off being grouped into more or less clusters. In this exercise we are going to find the optimal number of clusters using a [ClusteringEvaluator](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.evaluation.ClusteringEvaluator), which can calculate the [silhouette score](https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_silhouette_analysis.html) for us.
 
 <br/>
 
