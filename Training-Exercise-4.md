@@ -27,5 +27,5 @@ It is also possible to put all the steps (idexer, assembler and classifier) in a
 </details>
 
 <br/>
-<br/>[Solutions to Exercise 4](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-4)<br/><br/>
 
+[Solutions to Exercise 4](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-4)<br/><br/>
