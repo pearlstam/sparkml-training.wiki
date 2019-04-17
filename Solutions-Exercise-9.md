@@ -45,7 +45,7 @@
        return [vocabulary[int(x)] for x in xs]
      return F.udf(indices_to_terms, ArrayType(StringType()))
 
-   ldatopicswords = ldaTopicIndices.withColumn("topics_words", indices_to_terms(vocab)("termIndices"))
+   ldatopicswords = ldaTopicIndices.withColumn("topics_words", indices_to_terms(cv.vocabulary)("termIndices"))
 
    ldatopicswords.select("topics_words").show(25, False)
    ```
