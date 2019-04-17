@@ -14,3 +14,5 @@ The first four exercises will show you how to use a decision tree algorithm, whi
 ## &nbsp;&nbsp;[Exercise 6](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-6)
 ## &nbsp;&nbsp;[Exercise 7](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-7)
 ## &nbsp;&nbsp;[Exercise 8](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-8)
+# LDA
+## &nbsp;&nbsp;[Exercise 9](https://github.com/pearlstam/sparkml-training/wiki/Training-Exercise-9)
