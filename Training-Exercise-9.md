@@ -3,6 +3,8 @@ In the previous four exercises we went unsupervised with the k-means clustering 
 
 The method for using this LDA algorithm is no different than with the decision tree and k-means algorithms. It's only the details that are different. So dig right in!
 
+<br/>
+
 1. Explore the data
 
    For this exercise we are going to use the movie plots data set from the [Spark SQL training](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-1).  Load the data and explore it's contents. If you did the Spark SQL training you should already be familiar with it. If not, then take some time to have a look.
@@ -11,49 +13,34 @@ The method for using this LDA algorithm is no different than with the decision t
 
 2. Prepare the data
 
-   LDA uses weighted words in movie `Plot` to determine which combination of words form a potential topic. We'll need to extract the individual words from the Plot column by [tokenizing](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#module-pyspark.ml.feature) it.    
-
-
-# Explore the data
-In the first four exercises we worked with the supervised decision tree model. Now it's time to go unsupervised with the k-means clustering algorithm. We are going to let the algorithm group different cars based on common features.
+   LDA uses weighted words in movie `Plot` to determine which combination of words form a potential topic. We'll need to extract the individual words from the Plot column by [tokenizing](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.RegexTokenizer) it. When we have the individual words, we can determine their [frequency](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.CountVectorizer) per plot. The result of this frequency counting will become more accurate and useful after we have [removed stop words](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.StopWordsRemover). This will leave more meaningful words to count.
 
 <br/>
 
-1. Upload the data
+3. Run the algorithm  
 
-   Let's first get the list of cars. This dataset can be found [here](https://github.com/pearlstam/sparkml-training/blob/master/resources/datasets/cars.csv) in this repository. Download the `cars.csv` to your local computer by clicking the **Raw** button above the csv and then right clicking the page to **save as...**. You can then upload to dataset to your Databricks environment, by going to Data on the left and selecting the Add Data button. Select the `cars.csv` to upload and use the defaults.
+   The term frequency vector that you created in step 2 are the weigthed words or _features_ that you can feed the [LDA](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.clustering.LDA) algorithm. Note that LDA works the same way as k-means in that it will try to find a predetermined amount of `k` for you, which are topics in the case of LDA instead of clusters. Let's set `k` to 25 and see what it gives us.
 
-<br/>
+   The result of the algorithm can retrieved using the [`describeTopics()`](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.clustering.LDAModel.describeTopics) on the resulting model. This will return the topics found each with a list of word indices that make up the topic. 
 
-2. Load the data
-
-   Load the data as a Spark SQL DataFrame named `cars_df`.
-
-   **HINT** The default location where the file is stored in Databricks is `/FileStore/tables/cars.csv`.
+   Did you know that you get bonus points for placing all this in a pipeline? ;-)
 
 <br/>
 
-3. Display the data
+4. Check the model performance
 
-   Look at the data to get a feel for its content. We can do this using the `display` function on the `cars_df` dataframe, or by using the `show` function of the dataframe itself. We can also use the `dtypes` property or `printSchema` function of the dataframe. What do you notice about the columns and their datatypes?
-
-<br/>
-
-4. Reload the data
-
-   As you can see the first row of the data contains headers and most of the columns contain numbers (integers or doubles). When you load the data however without any additional parameters, Spark will load all the data as strings. You can change this by adding a `header` parameter during load and adding the `inferSchema` parameter. Unfortunately the data is a bit fickle and cannot be properly inferred by Spark. That's why we are going to provide an explicit schema together with the `header` parameter.
-
-   **HINT** A Spark schema can be created using the StructType and StructField objects from the spark.sql.types package.
-
-   ```python
-   from spark.sql.types import StructType, StructField, DoubleType, IntegerType, StringType
-   ```
+   The performance of this algorithm cannot be calculated, but must instead be validated by a domain expert. Since we are all domain experts when it comes to movies, we can verify the results ourselves. Let's do this by converting the list of word indices per topic to a list of actual words to see if the combination of words make sense. You can do this using the [vocabulary](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html#pyspark.ml.feature.CountVectorizerModel.vocabulary) that the CountVectorizer created. Can you make sense of the topics formed? 
 
 <br/>
 
-5. Verify the data
+<details>
+<summary>Bonus (Optional)</summary>
 
-   Display the reloaded dataset again to verify that the data is now loaded using the correct datatypes.
+<br/>
+The results in step 4 will show that most of the topics are formed on lists of names. Wouldn't it be fun to filter out the names and see what LDA comes up with then?
+
+</details>
 
 
-<br/>[Solutions to Exercise 5](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-5)<br/><br/>
+
+<br/>[Solutions to Exercise 9](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-9)<br/><br/>
