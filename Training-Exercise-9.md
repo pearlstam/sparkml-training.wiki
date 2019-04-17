@@ -42,5 +42,5 @@ The results in step 4 will show that most of the topics are formed on lists of n
 </details>
 
 
-
-<br/>[Solutions to Exercise 9](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-9)<br/><br/>
+<!--
+<br/>[Solutions to Exercise 9](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-9)<br/><br/> -->
