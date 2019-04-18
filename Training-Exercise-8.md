@@ -23,6 +23,6 @@ We discovered the optimal centers for 3 clusters using the K-means algorithm. Th
 
 4. Visualize the optimal cluster size
 
-   Now that we found the optimal score we can visualize it using a scatterplot. Create a scatterplot of the optimal cluster size. Differentiate between `prediction`, `weightlbs` and `brand`. You can use styl, size and hue to differentiate. 
+   Now that we found the optimal score we can train the model again and then visualize it by using a scatterplot. Create a scatterplot of the optimal cluster size. Differentiate between `prediction`, `weightlbs` and `brand`. You can use style, size and hue to differentiate. 
 
 <br/>[Solutions to Exercise 8](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-8)<br/><br/>
