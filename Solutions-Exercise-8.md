@@ -55,7 +55,6 @@
 
    You can also show the plot the cluster centers using the following snippet.
    ```python
-   plt.subplots()
    centers = model.clusterCenters()
    sns.scatterplot(x=[item[0] for item in centers], y=[item[1] for item in centers], palette=sns.xkcd_palette(["amber"]), size=[item[4] for item in centers], sizes=(15, 200), label='Center')
    display()
