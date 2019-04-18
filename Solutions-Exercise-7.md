@@ -21,3 +21,14 @@
    ```python
    predictions = model.transform(cars_vec_df)
    ```
+<br/>
+
+4. Plot the result
+   ```python
+   result = predictions.toPandas()
+
+   plt.subplots()
+   sns.scatterplot(x="mpg", y="cylinders", style='prediction', size='weightlbs', sizes=(15, 200), hue="brand", data=result)
+   display()
+   ```
+
