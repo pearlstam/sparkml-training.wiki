@@ -19,4 +19,11 @@ We have all our data prepared and are ready to go clustering. In this exercise w
 
    Create a new `predictions` dataframe using the Kmeans model and the `cars_vec_df` dataframe. This will add a prediction column with the number of the cluster to which each row belongs.
 
+<br />
+
+4. Plot the result
+
+   Now that we found the clusters we can visualize them by using a scatterplot. Create a scatterplot of the resulting dataframe. Differentiate between prediction, weightlbs and brand. You can use style, size and hue to differentiate. For x and y choose mpg and cylinders again.
+
+
 <br/>[Solutions to Exercise 7](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-7)<br/><br/>
