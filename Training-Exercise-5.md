@@ -39,5 +39,11 @@ In the first four exercises we worked with the supervised decision tree model. N
 
    Display the reloaded dataset again to verify that the data is now loaded using the correct datatypes.
 
+<br/>
+
+6. Plot the data
+
+   A good way to get a feel for the data is to visualize is using a [plot](https://github.com/jorisdevrede/seaborn-training/wiki). Let's make a scatterplot of the cars and differentiate by brand.
+
 
 <br/>[Solutions to Exercise 5](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-5)<br/><br/>
