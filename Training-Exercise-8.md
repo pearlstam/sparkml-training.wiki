@@ -13,4 +13,16 @@ We discovered the optimal centers for 3 clusters using the K-means algorithm. Th
 
    Run your Kmeans model and its evaluation again to calculate the silhouette score for cluster sizes from 2 through 10. Find which cluster size has the optimal score.
 
+<br/>
+
+3. Visualize the silhouette scores
+
+   The optimal score can be found more easily when you plot the scores in a visualization. Can you put the scores of step 2 in a lineplot to find the optimal score?
+
+<br/>
+
+4. Visualize the optimal cluster size
+
+   Now that we found the optimal score we can visualize it using a scatterplot. Create a scatterplot of the optimal cluster size. Differentiate between `prediction`, `weightlbs` and `brand`. You can use styl, size and hue to differentiate. 
+
 <br/>[Solutions to Exercise 8](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-8)<br/><br/>
