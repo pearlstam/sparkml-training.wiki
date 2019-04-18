@@ -22,3 +22,15 @@
 
    cars_df = spark.read.csv("/FileStore/tables/cars.csv", header=True, schema=myCarSchema)
    ```
+
+<br/>
+
+5. Plot the data
+   ```python
+   import seaborn as sns
+   import matplotlib.pyplot as plt
+
+   plt.subplots()
+   sns.scatterplot(x="mpg", y="cylinders", hue="brand", data=result)
+   display()
+   ```
