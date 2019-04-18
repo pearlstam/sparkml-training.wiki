@@ -25,7 +25,7 @@
 
 <br/>
 
-5. Plot the data
+6. Plot the data
    ```python
    import seaborn as sns
    import matplotlib.pyplot as plt
