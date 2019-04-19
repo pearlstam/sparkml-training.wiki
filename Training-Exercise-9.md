@@ -1,5 +1,5 @@
 # LDA
-In the previous four exercises we went unsupervised with the k-means clustering algorithm. Now we are going to try another type of unsupervised clustering using latent Dirichlet allocation or LDA for short. LDA is works well in natural language processing, to discover topics within documents based on the words that they contain. In this case we are going to try and find related movies based on their plot description.
+In the previous four exercises we went unsupervised with the k-means clustering algorithm. Now we are going to try another type of unsupervised clustering using latent Dirichlet allocation or [LDA](https://medium.com/@lettier/how-does-lda-work-ill-explain-using-emoji-108abf40fa7d) for short. LDA is works well in natural language processing, to discover topics within documents based on the words that they contain. In this case we are going to try and find related movies based on their plot description.
 
 The method for using this LDA algorithm is no different than with the decision tree and k-means algorithms. It's only the details that are different. So dig right in!
 
