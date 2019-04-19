@@ -44,6 +44,7 @@ In the first four exercises we worked with the supervised decision tree model. N
 6. Plot the data
 
    A good way to get a feel for the data is to visualize is using a [plot](https://github.com/jorisdevrede/seaborn-training/wiki). Let's make a scatterplot of the cars and differentiate by brand. Choose mpg and cylinders for x and y
-
+<br/>
+HINT: You cannot plot a spark dataframe directly, first make a pandas dataframe by doing pandas_df = df.toPandas()
 
 <br/>[Solutions to Exercise 5](https://github.com/pearlstam/sparkml-training/wiki/Solutions-Exercise-5)<br/><br/>
